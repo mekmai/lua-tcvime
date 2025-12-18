@@ -1,1 +1,1 @@
-require("myexample")
+require("myexample").setup()
